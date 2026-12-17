@@ -1,6 +1,6 @@
 // Only current-build program assets are cached. Learning data stays in IndexedDB.
-const CACHE='gre-community-shell-cc081f08aea71bfc';
-const ASSETS=["assets/bb3600-CWh1zfKL.js","assets/index-DhNj_GnK.css","assets/index-DnIBsGxH.js","assets/sql-wasm-C1U8OeUW.wasm"]; // Replaced with the current build's asset URLs after build.
+const CACHE='gre-community-shell-6cccbd93ad809d20';
+const ASSETS=["assets/bb3600-CWh1zfKL.js","assets/index-Ba1eoXZj.js","assets/index-DIbg01C3.css","assets/sql-wasm-C1U8OeUW.wasm"]; // Replaced with the current build's asset URLs after build.
 const allowed=new Set((ASSETS||[]).map(path=>new URL(path,self.registration.scope).pathname));
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>{e.waitUntil((async()=>{try{for(const key of await caches.keys())if(key.startsWith('gre-community-shell-')&&key!==CACHE)await caches.delete(key);}catch{/* Storage may be unavailable; do not touch learning records. */}await self.clients.claim();})());});
