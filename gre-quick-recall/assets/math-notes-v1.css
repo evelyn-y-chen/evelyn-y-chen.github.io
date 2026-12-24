@@ -1,0 +1,31 @@
+.quickTable.qsSymbolTable>.quickRow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(86px,.66fr) minmax(0,1.08fr) minmax(192px,1.35fr) minmax(142px,.84fr);align-items:stretch}
+.qsSymbolTable>.quickRow>*{min-width:0;overflow-wrap:anywhere}
+.qsSymbolTable>.quickRow>.sharedMemoryRow{grid-column:1/-1}
+.qsSymbolTable .qsSymbolCell{display:flex;align-items:center;justify-content:center;padding:10px 6px;border-right:1px solid var(--line);text-align:center;font:600 1.2rem/1.45 "Cambria Math","STIX Two Math",serif;white-space:pre-wrap;user-select:text}
+.qsSymbolTable>.quickHeader>span:nth-child(2){text-align:center}
+.qsSymbolTable>.quickRow>.trafficLights{grid-column:auto;flex-wrap:wrap;justify-content:center}
+@media(max-width:1000px){
+ .quickTable.qsSymbolTable>.quickRow{grid-template-columns:minmax(0,1.2fr) minmax(76px,.7fr) minmax(0,1.4fr)}
+ .qsSymbolTable>.quickHeader>span:nth-child(n+4){display:none}
+ .qsSymbolTable>.quickRow>.qsNoteCell{grid-column:1/3}
+ .qsSymbolTable>.quickRow>.trafficLights{grid-column:3}
+}
+@media(max-width:600px){
+ .quickTable.qsSymbolTable>.quickRow{grid-template-columns:minmax(0,1.55fr) minmax(78px,1fr);padding:8px}
+ .qsSymbolTable>.quickHeader>span:nth-child(3){display:none}
+ .qsSymbolTable>.quickRow>.quickMeaning,.qsSymbolTable>.quickRow>.trafficLights,.qsSymbolTable>.quickRow>.qsNoteCell{grid-column:1/-1}
+ .qsSymbolTable .qsSymbolCell{border-right:none;border-bottom:1px solid var(--line)}
+}
+.qsSymbolTable button.qsSymbolToggle{cursor:pointer;background:transparent;color:inherit;border-top:0;border-left:0;border-radius:0;border-bottom:0;min-height:44px;user-select:none}
+.qsSymbolTable button.qsSymbolToggle[aria-expanded=false]{line-height:1.5;font-family:inherit;font-weight:500;font-size:.86rem;color:var(--community-muted,currentColor)}
+.qsSymbolTable button.qsSymbolToggle:hover{background:#7395ac18}
+.qsSymbolTable button.qsSymbolToggle:focus-visible{outline:2px solid #678da7;outline-offset:-3px}
+@media(max-width:600px){.qsSymbolTable button.qsSymbolToggle{border-bottom:1px solid var(--line)}}
+
+.qsSymbolTable .qsNoteCell{display:flex;flex-direction:column;justify-content:center;gap:4px;border-right:1px solid var(--line);padding:6px;min-width:0}
+.qsSymbolTable .qsNoteToggle{color:inherit;background:transparent;border:0;cursor:pointer;font:inherit;font-size:.86rem;min-height:40px;padding:6px}
+.qsSymbolTable .qsNoteToggle[aria-expanded=true]{min-height:28px;align-self:flex-end;font-size:.78rem}
+.qsSymbolTable .qsNoteToggle:hover{background:#7395ac18}
+.qsSymbolTable .qsNoteCell .sharedWordMemory{width:100%;box-sizing:border-box;min-width:0;padding:8px}
+.qsSymbolTable .qsNoteCell textarea{width:100%;box-sizing:border-box;min-width:0}
+@media(max-width:600px){.qsSymbolTable .qsNoteCell{border-right:0;border-bottom:1px solid var(--line)}}
