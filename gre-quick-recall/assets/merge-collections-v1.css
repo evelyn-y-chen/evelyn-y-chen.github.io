@@ -1,0 +1,13 @@
+.notebookHistory .studyListProgressRow[draggable=true] .studyListOpen{cursor:grab}
+.notebookHistory .inkMergeOver{outline:2px solid var(--community-accent);background:var(--community-soft);border-radius:10px}
+.notebookHistory>header{flex-wrap:wrap;gap:8px}
+dialog.inkMerge{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(430px,94vw);max-height:90dvh;overflow:auto;background:var(--community-surface,#fff);color:var(--community-text,#253342);padding:22px;border:1px solid var(--community-line);border-radius:16px;box-shadow:0 15px 55px #0002;text-align:left}
+dialog.inkMerge::backdrop{background:#18233366}
+dialog.inkMerge h2{font-size:19px;margin:0 0 18px}
+dialog.inkMerge label{display:grid;gap:5px;margin:12px 0;font-size:14px}
+dialog.inkMerge :is(select,input){display:block;box-sizing:border-box;min-width:0;width:100%;min-height:42px;border:1px solid var(--community-line);color:inherit;background:var(--community-bg);font-size:16px;border-radius:8px;padding:8px}
+dialog.inkMerge div,dialog.inkMerge footer{display:flex;gap:8px;flex-wrap:wrap}
+dialog.inkMerge div button{font-size:13px;overflow-wrap:anywhere;white-space:normal;text-align:left}
+dialog.inkMerge button[aria-pressed=true]{background:var(--community-soft);border-color:var(--community-accent)}
+dialog.inkMerge p,dialog.inkMerge strong{font-size:14px;line-height:1.6}
+dialog.inkMerge footer{justify-content:flex-end;margin-top:16px}
