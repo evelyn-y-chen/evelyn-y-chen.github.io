@@ -1,0 +1,23 @@
+.quickTable.qsSymbolTable>.quickRow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(86px,.66fr) minmax(0,1.23fr) minmax(0,.9fr) minmax(142px,.84fr);align-items:stretch}
+.qsSymbolTable>.quickRow>*{min-width:0;overflow-wrap:anywhere}
+.qsSymbolTable>.quickRow>.sharedMemoryRow{grid-column:1/-1}
+.qsSymbolTable .qsSymbolCell{display:flex;align-items:center;justify-content:center;padding:10px 6px;border-right:1px solid var(--line);text-align:center;font:600 1.2rem/1.45 "Cambria Math","STIX Two Math",serif;white-space:pre-wrap;user-select:text}
+.qsSymbolTable>.quickHeader>span:nth-child(2){text-align:center}
+.qsSymbolTable>.quickRow>.trafficLights{grid-column:auto;flex-wrap:wrap;justify-content:center}
+@media(max-width:1000px){
+ .quickTable.qsSymbolTable>.quickRow{grid-template-columns:minmax(0,1.2fr) minmax(76px,.7fr) minmax(0,1.4fr)}
+ .qsSymbolTable>.quickHeader>span:nth-child(n+4){display:none}
+ .qsSymbolTable>.quickRow>.mathCategoryCell{grid-column:1/3}
+ .qsSymbolTable>.quickRow>.trafficLights{grid-column:3}
+}
+@media(max-width:600px){
+ .quickTable.qsSymbolTable>.quickRow{grid-template-columns:minmax(0,1.55fr) minmax(78px,1fr);padding:8px}
+ .qsSymbolTable>.quickHeader>span:nth-child(3){display:none}
+ .qsSymbolTable>.quickRow>.quickMeaning,.qsSymbolTable>.quickRow>.trafficLights,.qsSymbolTable>.quickRow>.mathCategoryCell{grid-column:1/-1}
+ .qsSymbolTable .qsSymbolCell{border-right:none;border-bottom:1px solid var(--line)}
+}
+.qsSymbolTable button.qsSymbolToggle{cursor:pointer;background:transparent;color:inherit;border-top:0;border-left:0;border-radius:0;border-bottom:0;min-height:44px;user-select:none}
+.qsSymbolTable button.qsSymbolToggle[aria-expanded=false]{line-height:1.5;font-family:inherit;font-weight:500;font-size:.86rem;color:var(--community-muted,currentColor)}
+.qsSymbolTable button.qsSymbolToggle:hover{background:#7395ac18}
+.qsSymbolTable button.qsSymbolToggle:focus-visible{outline:2px solid #678da7;outline-offset:-3px}
+@media(max-width:600px){.qsSymbolTable button.qsSymbolToggle{border-bottom:1px solid var(--line)}}
