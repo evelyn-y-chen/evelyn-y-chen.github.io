@@ -1,0 +1,7 @@
+dialog.inkMatchDialog .inkMatchItem .inkCompare{display:block;flex:1;min-width:0}
+dialog.inkMatchDialog .inkCompare .inkDiff{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:start;margin:4px 0 8px;line-height:1.45}
+.inkDiff>span:nth-child(2){align-self:center;color:var(--community-accent)}
+.inkDiff>span small{display:block;margin-bottom:3px}
+.inkMatchItem:has(:checked) .inkDiff>span:last-child{font-weight:600;color:var(--community-accent)}
+.inkCompare>small{font-weight:400}
+@media(max-width:480px){dialog.inkMatchDialog .inkCompare .inkDiff{gap:6px;font-size:15px}dialog.inkMatchDialog .inkMatchItem{padding:10px 12px}dialog.inkMatchDialog header button{padding:6px;font-size:13px}}
