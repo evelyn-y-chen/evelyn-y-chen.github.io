@@ -1,0 +1,22 @@
+.inkMatchBar,.inkMatchBar>label,.inkMatchPick,.inkMatchDialog header div,.inkMatchDialog footer{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.inkMatchBar{margin:10px 0;padding:8px 0;border-block:1px solid var(--community-line)}
+.inkMatchBar small,.inkMatchDialog small{font-size:13px;line-height:1.5;opacity:.82}
+main .notebookCollectMode .notebookWordNumber label.inkMatchPick{display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;font:inherit;min-width:24px}
+main .notebookCollectMode :is(.inkMatchPick,.inkMatchBar) input[type=checkbox]{appearance:auto;width:18px;height:18px;min-height:0;margin:0;flex:none;accent-color:var(--community-accent);cursor:pointer}
+dialog.inkMatchDialog{position:fixed;inset:0;margin:auto;box-sizing:border-box;width:min(650px,95vw);max-height:88dvh;padding:0;background:var(--community-surface,#fff);color:var(--community-text,#253342);border:1px solid var(--community-line);border-radius:16px;box-shadow:0 16px 50px #0002;text-align:left;overflow:hidden}
+dialog.inkMatchDialog[open]{display:flex;flex-direction:column}
+dialog.inkMatchDialog::backdrop{background:#13233466}
+dialog.inkMatchDialog header,dialog.inkMatchDialog footer{display:block;flex:none;padding:14px 18px}
+dialog.inkMatchDialog header div{margin-top:8px}
+dialog.inkMatchDialog h2{font-size:19px;margin:0}
+dialog.inkMatchDialog p{font-size:14px;margin:4px 0}
+dialog.inkMatchDialog footer{display:flex;justify-content:flex-end}
+.inkMatchRows{min-height:0;overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--community-line)}
+.inkMatchItem{padding:12px 18px;overflow-wrap:anywhere}
+.inkMatchItem+.inkMatchItem{border-top:1px solid var(--community-line)}
+.inkMatchItem:has(:checked){background:var(--community-soft)}
+dialog.inkMatchDialog .inkMatchItem label{display:flex;align-items:flex-start;gap:10px;cursor:pointer;line-height:1.55;font-size:16px;font-weight:400;white-space:pre-line}
+.inkMatchItem label>span>*{display:block}
+.inkMatchItem input{margin-top:4px!important}
+dialog.inkMatchDialog select{box-sizing:border-box;width:calc(100% - 28px);min-width:0;margin:7px 0 0 28px;padding:6px;border-radius:7px;background:var(--community-surface,#fff);color:inherit;font-size:14px;border:1px solid var(--community-line)}
+@media(max-height:480px){dialog.inkMatchDialog[open]{display:block;overflow:auto}}
