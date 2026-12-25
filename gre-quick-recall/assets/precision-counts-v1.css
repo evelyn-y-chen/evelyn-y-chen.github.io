@@ -1,0 +1,8 @@
+.inkPrecise>.inkScale{width:min(334px,100%);flex:0 1 334px;padding:0 6px;box-sizing:border-box;font-variant-numeric:tabular-nums}
+.inkPrecise .inkTotal{display:block;text-align:center;font-size:13px;font-weight:600;line-height:1.55;margin:0 0 6px;white-space:normal;color:var(--community-text)}
+.inkCounts{position:relative;height:16px;margin:0 12px;line-height:16px;pointer-events:none}
+.inkPrecise .inkCounts span{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:650;line-height:16px}
+.inkCounts [data-included=false]{opacity:.58}
+.inkPrecise .inkLegend{padding-bottom:4px}
+.inkPrecise .inkTrack{margin-top:-3px}
+@media(max-width:650px){.inkPrecise>.inkScale{flex:1 1 100%;order:5;max-width:410px;margin:4px auto}.inkPrecise .inkCounts span{font-size:12px}}
