@@ -1,0 +1,31 @@
+.inkPrecise{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:10px 0;color:var(--community-text);font-size:13px;grid-column:1/-1}
+.inkPrecise button,.inkPrecise select{font:inherit;color:inherit;min-height:34px;background:var(--community-surface,#fff);padding:5px 10px;border:1px solid var(--community-line,#d8d9da);border-radius:9px}
+.inkPrecise .inkSwitch{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.inkSwitch i{display:block;width:28px;height:16px;border-radius:10px;padding:2px;background:#9ca4aa;box-sizing:border-box}
+.inkSwitch i:before{content:"";display:block;width:12px;height:12px;background:white;border-radius:50%;box-shadow:0 1px 3px #0002}
+.inkSwitch[aria-checked=true] i{background:var(--community-accent,#39705e)}
+.inkSwitch[aria-checked=true] i:before{transform:translateX(12px)}
+.inkHint,.inkPrecise summary{opacity:.84}
+.inkPrecise summary{cursor:pointer}
+.inkPrecise details[open]{flex-basis:100%;line-height:1.7}
+main .trafficLights.inkRail{display:flex!important;align-items:center;justify-content:flex-end;min-width:0;max-width:100%;overflow:visible}
+.inkScale{width:min(260px,100%);min-width:0;box-sizing:border-box;display:block;direction:ltr;color:var(--community-text);font-size:12px;user-select:none;-webkit-user-select:none;touch-action:pan-y;line-height:1.25}
+.inkTrack{position:relative;cursor:pointer;height:34px;margin:0;touch-action:pan-y;border-radius:7px;outline-offset:1px}
+.inkTrack:focus-visible{outline:2px solid var(--community-accent)}
+.inkLine{position:absolute;pointer-events:none;left:12px;right:12px;top:calc(50% - 2px);height:4px;border-radius:3px;background:linear-gradient(90deg,#cb5148,#e76e52 25%,#e88952 40%,#e7b53e 60%,#c9bb4a 80%,#41926e)}
+.inkScale .inkTrack .inkLine i{position:absolute;box-sizing:border-box;display:block;top:50%;transform:translate(-50%,-50%);width:11px;height:11px;margin:0;border:2px solid var(--dot);border-radius:50%;background:var(--community-surface,#fff);--dot:#cb5148}
+.inkScale .inkTrack .inkLine i:nth-child(2){--dot:#d95e4d}
+.inkScale .inkTrack .inkLine i:nth-child(3){--dot:#e37649}
+.inkScale .inkTrack .inkLine i:nth-child(4){--dot:#d6a024}
+.inkScale .inkTrack .inkLine i:nth-child(5){--dot:#bca524}
+.inkScale .inkTrack .inkLine i:nth-child(6){--dot:#398162}
+.inkScale .inkTrack .inkLine i.inkThumb{width:18px;height:18px;border:3px solid var(--community-surface,#fff);background:var(--dot);box-shadow:0 0 0 2px var(--dot),0 2px 6px #0003}
+.inkScale .inkLine .inkFade{opacity:.5}
+.inkLegend{display:grid;grid-template-columns:48% 34% 18%;white-space:nowrap;text-align:center;font-weight:500;pointer-events:none}
+.inkLegend span:last-child{text-align:right}
+.inkScale[data-color=unknown] .inkLegend span:first-child,.inkScale[data-color=fuzzy] .inkLegend span:nth-child(2),.inkScale[data-color=familiar] .inkLegend span:last-child{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.inkPrecise{gap:6px}.inkHint{flex:1 1 100%;order:3}.inkPrecise .inkScale{flex:1 1 100%}.inkRail .inkScale{width:100%;max-width:320px}.inkTrack{height:40px}}
+.inkLine:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 48.8%,var(--community-surface,#fff) 48.8% 51.2%,transparent 51.2% 88.8%,var(--community-surface,#fff) 88.8% 91.2%,transparent 91.2%);z-index:0}
+.inkLine i{z-index:1}
+.inkRail .inkTrack,.inkRail .inkLegend{width:100%}
+.inkPrecise select:focus-visible,.inkPrecise button:focus-visible{outline:2px solid var(--community-accent);outline-offset:2px}
